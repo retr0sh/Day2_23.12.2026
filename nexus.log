@@ -1,0 +1,33 @@
+[2026-12-23 09:31:04] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры (порог: 80.0 C)
+[2026-12-23 09:31:04] [INFO] [MetricsCollectorPlugin] Инициализация сборщика статистики
+[2026-12-23 09:31:04] [INFO] [TelemetryService] Зарегистрировано устройство: SRV-01
+[2026-12-23 09:31:04] [INFO] [TelemetryService] Зарегистрировано устройство: SRV-02
+[2026-12-23 09:31:04] [WARN] [ThresholdAlertPlugin] ТРЕВОГА! Перегрев устройства SRV-01 (84.7 C)
+[2026-12-23 09:31:04] [INFO] [ControlService] Команда COOLING_ON отправлена на SRV-01 (инициатор: operator)
+[2026-12-23 09:31:04] [INFO] [ControlService] Команда REBOOT отправлена на SRV-01 (инициатор: operator)
+[2026-12-23 09:31:04] [ERR] [ControlService] Команда REBOOT отклонена: Устройство 'SRV-99' не найдено
+[2026-12-23 09:31:04] [WARN] [ControlService] Устройство 'SRV-03' в статусе OFFLINE — команда отклонена
+[2026-12-23 09:31:04] [INFO] [MetricsCollectorPlugin] Сводка: зарегистрировано устройств=2, пакетов телеметрии=2, температура: min=45.2 C, max=84.7 C
+[2026-12-23 09:31:04] [INFO] [ThresholdAlertPlugin] Остановка плагина
+[2026-12-23 09:33:49] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры (порог: 80.0 C)
+[2026-12-23 09:33:49] [INFO] [MetricsCollectorPlugin] Инициализация сборщика статистики
+[2026-12-23 09:33:49] [INFO] [TelemetryService] Зарегистрировано устройство: SRV-01
+[2026-12-23 09:33:49] [INFO] [TelemetryService] Зарегистрировано устройство: SRV-02
+[2026-12-23 09:33:49] [WARN] [ThresholdAlertPlugin] ТРЕВОГА! Перегрев устройства SRV-01 (84.7 C)
+[2026-12-23 09:33:49] [INFO] [ControlService] Команда COOLING_ON отправлена на SRV-01 (инициатор: operator)
+[2026-12-23 09:33:49] [INFO] [ControlService] Команда REBOOT отправлена на SRV-01 (инициатор: operator)
+[2026-12-23 09:33:49] [ERR] [ControlService] Команда REBOOT отклонена: Устройство 'SRV-99' не найдено
+[2026-12-23 09:33:49] [WARN] [ControlService] Устройство 'SRV-03' в статусе OFFLINE — команда отклонена
+[2026-12-23 09:33:49] [INFO] [MetricsCollectorPlugin] Сводка: зарегистрировано устройств=2, пакетов телеметрии=2, температура: min=45.2 C, max=84.7 C
+[2026-12-23 09:33:49] [INFO] [ThresholdAlertPlugin] Остановка плагина
+[2026-12-24 08:59:23] [INFO] [ThresholdAlertPlugin] Инициализация модуля контроля температуры (порог: 80.0 C)
+[2026-12-24 08:59:23] [INFO] [MetricsCollectorPlugin] Инициализация сборщика статистики
+[2026-12-24 08:59:23] [INFO] [TelemetryService] Зарегистрировано устройство: SRV-01
+[2026-12-24 08:59:23] [INFO] [TelemetryService] Зарегистрировано устройство: SRV-02
+[2026-12-24 08:59:23] [WARN] [ThresholdAlertPlugin] ТРЕВОГА! Перегрев устройства SRV-01 (84.7 C)
+[2026-12-24 08:59:23] [INFO] [ControlService] Команда COOLING_ON отправлена на SRV-01 (инициатор: operator)
+[2026-12-24 08:59:23] [INFO] [ControlService] Команда REBOOT отправлена на SRV-01 (инициатор: operator)
+[2026-12-24 08:59:23] [ERR] [ControlService] Команда REBOOT отклонена: Устройство 'SRV-99' не найдено
+[2026-12-24 08:59:23] [WARN] [ControlService] Устройство 'SRV-03' в статусе OFFLINE — команда отклонена
+[2026-12-24 08:59:23] [INFO] [MetricsCollectorPlugin] Сводка: зарегистрировано устройств=2, пакетов телеметрии=2, температура: min=45.2 C, max=84.7 C
+[2026-12-24 08:59:23] [INFO] [ThresholdAlertPlugin] Остановка плагина

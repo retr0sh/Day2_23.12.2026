@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexus-core"
+version = "1.0.0"
+description = "Модульная система обработки телеметрии на Python"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+nexus-app = "nexus.app.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
